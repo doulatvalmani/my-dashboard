@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <header>
+            <h1>Dashboard</h1>
+            <div id="datetime"></div>
+        </header>
+        <div class="widgets">
+            <div class="widget">
+                <h2>Welcome</h2>
+                <input type="text" id="welcomeInput" placeholder="Enter your name">
+                <p id="welcomeMessage">Hello, Guest!</p>
+            </div>
+            <div class="widget">
+                <h2>To-Do List</h2>
+                <input type="text" id="todoInput" placeholder="New task...">
+                <button id="addTodo">Add</button>
+                <ul id="todoList"></ul>
+            </div>
+            <div class="widget">
+                <h2>Real Weather</h2>
+                <input type="text" id="cityInput" placeholder="Enter city name" value="London">
+                <button id="getWeatherBtn">Get Weather</button>
+                <div id="weatherResult">
+                    <p>Click "Get Weather" to see live data</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
